@@ -1,0 +1,28 @@
+# Python Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Datasets
+creditcard.csv
+*.csv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Results (Visualizations / Outputs / Logs)
+results/
+*.png
+*.txt
+results.txt
+results_utf8.txt
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
